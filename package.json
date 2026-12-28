@@ -1,0 +1,9 @@
+{
+  "name": "fuxuxu-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "description": "复习序 · 离线试排示例与产品设计记录",
+  "type": "commonjs",
+  "scripts": { "test": "node --test tests/plan.test.cjs" },
+  "engines": { "node": ">=18" }
+}

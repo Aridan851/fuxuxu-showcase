@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title">
+<title id="title">复习序 · 个人复习智能体。先算清时间，再决定怎么改。</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2="0.45"><stop stop-color="#23274d"/><stop offset="1" stop-color="#454b85"/></linearGradient>
+  <pattern id="dots" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.15" fill="#c3c7ff" opacity=".18"/></pattern>
+  <style>text{font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Noto Sans SC',sans-serif;fill:white}.num{font:18px Arial,sans-serif;fill:#dce2ff}.muted{fill:#dbe0ff;font-size:19px}</style>
+</defs>
+<rect width="1200" height="316" rx="25" fill="url(#sky)"/>
+<path d="M573 0h602q25 0 25 25v266q0 25-25 25H573Z" fill="url(#dots)"/>
+<rect x="51" y="46" width="53" height="53" rx="16" fill="#f3f2ff"/>
+<path d="M62 61h8q5 0 8 4 3-4 8-4h8v23h-8q-5 0-8 4-3-4-8-4h-8ZM78 65v23" fill="none" stroke="#3a417b" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M83 59h5v13l-2.5-2-2.5 2Z" fill="#25977a"/>
+<text x="123" y="87" font-size="36" font-weight="bold" letter-spacing="4">复习序</text>
+<text x="260" y="83" class="muted">个人复习智能体</text>
+<text x="49" y="185" font-size="46" font-weight="bold">先算清时间，再决定怎么改。</text>
+<text x="53" y="254" font-size="21" style="fill:#aeecd6">林峰　 /　 产品设计与开发　 /　 个人项目</text>
+<g transform="translate(731 37)">
+ <rect width="414" height="242" rx="22" fill="#272e5e" stroke="#7279ad"/>
+ <text x="26" y="42" font-size="20" font-weight="bold">考前五天</text><text x="385" y="42" text-anchor="end" class="muted">每天 65 分钟</text>
+ <g transform="translate(30 73)">
+ <g fill="#727bc9"><rect width="57" height="99" rx="7"/><rect x="74" width="57" height="99" rx="7"/><rect x="148" width="57" height="99" rx="7"/><rect x="222" width="57" height="99" rx="7"/><rect x="296" width="57" height="99" rx="7"/></g>
+ <g fill="#83d6ba"><rect width="57" height="23" rx="5"/><rect x="74" width="57" height="23" rx="5"/><rect x="148" width="57" height="23" rx="5"/><rect x="222" width="57" height="23" rx="5"/><rect x="296" width="57" height="23" rx="5"/></g>
+ <g text-anchor="middle"><text x="28" y="129" class="num">12/17</text><text x="102" y="129" class="num">12/18</text><text x="176" y="129" class="num">12/19</text><text x="250" y="129" class="num">12/20</text><text x="324" y="129" class="num">12/21</text></g>
+ </g>
+</g>
+</svg>

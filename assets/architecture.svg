@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="606" viewBox="0 0 1120 606" role="img" aria-labelledby="title desc">
+<title id="title">复习序的请求处理与确认流程</title>
+<desc id="desc">学生提出请求，模型识别意图，本地程序检查条件和任务身份，再运行排程器。条件不清就追问，可行的方案等待学生确认，写入前仍要核对版本。</desc>
+<defs>
+  <marker id="end" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="4"><path d="M0 0 7 4 0 8Z" fill="#7278a2"/></marker>
+  <marker id="back" orient="auto" markerWidth="8" markerHeight="8" refX="6" refY="4"><path d="M0 0 7 4 0 8Z" fill="#b66a26"/></marker>
+  <style>text{font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Noto Sans SC',sans-serif;fill:#252c4e} .s{font-size:18px;fill:#535f78}.l{font-size:24px;font-weight:700}.k{font-size:17px;letter-spacing:1px;font-weight:600;fill:#50569e}.f{fill:none;stroke:#7278a2;stroke-width:2.5;marker-end:url(#end)}.a{fill:#fff;stroke:#d6daeb;stroke-width:1.6}</style>
+</defs>
+<rect width="1120" height="606" rx="22" fill="#f6f7fb"/>
+<text x="44" y="54" class="l">一句“每天少半小时”，怎样变成一份可检查的草案？</text>
+<text x="44" y="91" class="s">完整项目的处理路径　 /　 用自然语言提出请求，确认后才改动正式日程</text>
+<path d="M344 202h59" class="f"/>
+<path d="M710 202h59" class="f"/>
+<path d="M930 288v76" class="f"/>
+<path d="M776 455h-58" class="f"/>
+<path d="M408 455h-57" class="f"/>
+<g transform="translate(44 122)">
+ <rect width="300" height="166" rx="16" class="a"/>
+ <text x="23" y="37" class="k">01　学生</text>
+ <text x="23" y="76" class="l">说出目标与变化</text>
+ <text x="23" y="112" class="s">“每天从 90 分钟减到 60 分钟，</text>
+ <text x="23" y="140" class="s">哪些任务来不及做？”</text>
+</g>
+<g transform="translate(410 122)">
+ <rect width="300" height="166" rx="16" fill="#e7e9fc" stroke="#aab1e3" stroke-width="1.5"/>
+ <text x="23" y="37" class="k">02　主 Agent</text>
+ <text x="23" y="76" class="l">理解请求，提出操作</text>
+ <text x="23" y="112" class="s">结合上下文，提取科目、时长</text>
+ <text x="23" y="140" class="s">和范围，选择要调用的工具。</text>
+</g>
+<g transform="translate(776 122)">
+ <rect width="300" height="166" rx="16" class="a"/>
+ <text x="23" y="37" class="k">03　本地程序</text>
+ <text x="23" y="76" class="l">核对操作对象</text>
+ <text x="23" y="112" class="s">核对课程、任务、时间窗口</text>
+ <text x="23" y="140" class="s">以及本次操作的权限。</text>
+</g>
+<path d="M829 288v42H192v-34" stroke="#b66a26" stroke-dasharray="6 5" stroke-width="2.2" fill="none" marker-end="url(#back)"/>
+<rect x="324" y="309" width="412" height="40" rx="20" fill="#fff0df"/>
+<text x="530" y="336" font-size="18" style="fill:#90470d" text-anchor="middle">若指向不清，先追问并保留现有计划</text>
+<g transform="translate(776 371)">
+ <rect width="300" height="181" rx="16" class="a"/>
+ <text x="23" y="37" class="k">04　本地排程器</text>
+ <text x="23" y="76" class="l">按约束试排</text>
+ <text x="23" y="112" class="s">扣除占用与间歇，计算能排下</text>
+ <text x="23" y="140" class="s">的练习、订正及剩余缺口。</text>
+</g>
+<g transform="translate(410 371)">
+ <rect width="300" height="181" rx="16" fill="#e1f2e9" stroke="#83b6a0" stroke-width="1.5"/>
+ <text x="23" y="37" class="k" style="fill:#16735b">05　学生</text>
+ <text x="23" y="76" class="l">比较方案，决定取舍</text>
+ <text x="23" y="112" class="s">查看缺口，可继续追问或试排。</text>
+ <text x="23" y="140" class="s">明确确认后才进入写入步骤。</text>
+</g>
+<g transform="translate(44 371)">
+ <rect width="300" height="181" rx="16" class="a"/>
+ <text x="23" y="37" class="k">06　本地程序</text>
+ <text x="23" y="76" class="l">复核后更新计划</text>
+ <text x="23" y="112" class="s">重查版本、时效与冲突。</text>
+ <text x="23" y="140" class="s">条件变化时保留原表，重新核对。</text>
+</g>
+</svg>
